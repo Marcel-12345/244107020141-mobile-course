@@ -1,7 +1,6 @@
-1. Buka salah satu folder pada week 5-8 (contohnya, week 5).
-2. Buka AI assistant (contoh, copilot pada VSC).
-3. Ketik prompt ini (contoh):
-![tampilan pada prompt](screenshots/Prompt.png)
-4. Lalu, tunggu hingga AI membantu kode tersebut.
-5. Jika sudahh selesai, maka kode tersebut sudah berhasil dibuat sesuai pada prompt tersebut.
-![tampilan pada hasil](screenshots/Final.png)
+1. Buat folder dan file seperti berikut:
+![tampilan pada prompt](screenshots/Folder.png)
+2. Ketik kode pada file ai_service.dart.
+3. Buat pada file chat_screen menggunakan AI.
+4. Berikut adalah tampilannya:
+![tampilan pada hasil](screenshots/Tampilan.png)
