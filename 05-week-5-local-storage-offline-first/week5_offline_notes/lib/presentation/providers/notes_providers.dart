@@ -1,8 +1,10 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../data/repositories/note_repository_impl.dart';
-import '../../domain/repositories/note_repository.dart';
-import '../../domain/usecases/get_notes.dart';
-import '../../domain/entities/note.dart';
+
+import '../../data/local/db.dart';
+import '../../features/notes/data/repositories/note_repository_impl.dart';
+import '../../features/notes/domain/entities/note.dart';
+import '../../features/notes/domain/repositories/note_repository.dart';
+import '../../features/notes/domain/usecases/get_notes.dart';
 
 // Data layer: database opener disuntikkan (mudah diganti fake saat test)
 final noteRepositoryProvider = Provider<NoteRepository>((ref) {
