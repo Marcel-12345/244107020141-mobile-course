@@ -1,0 +1,1 @@
+Tujuan, untuk melancarkan sebuah aplikasi.
